@@ -1,0 +1,10 @@
+node_modules
+.git
+.gitignore
+.venv
+.idea
+.env
+*.pem
+README.md
+Dockerfile
+.dockerignore
