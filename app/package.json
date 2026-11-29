@@ -1,7 +1,7 @@
 {
   "name": "project1",
   "version": "1.0.0",
-  "description": "DevOps Project 1: Hello World app deployed with Docker and CI/CD",
+  "description": "DevOps Project 1: Hello World app deployed with Docker and CI/CD : [currently testing manual ci/cd]",
   "main": "app.js",
   "scripts": {
     "start": "node app.js"
