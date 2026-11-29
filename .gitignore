@@ -1,0 +1,4 @@
+*.pem
+.venv/
+node_modules/
+.env
