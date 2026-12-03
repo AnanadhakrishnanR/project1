@@ -4,7 +4,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get("/", (req, res) => {
-  res.send("<h1>Hello World from my DevOps Project.</h1>");
+  res.send("<h1>Hello World from my DevOps Project1.</h1>");
 });
 
 // Health check endpoint (useful later for Docker and monitoring)
